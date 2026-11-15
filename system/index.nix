@@ -152,7 +152,7 @@
 			curl
 			dunst
 			flatpak
-			openssl_4_0
+			openssl
 			pcmanfm
 			pinentry-qt
 			pulsemixer
