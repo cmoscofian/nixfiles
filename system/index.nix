@@ -56,7 +56,7 @@
 
 	i18n =
 	{
-		defaultLocale = "en_GB.UTF-8";
+		defaultLocale = "sv_SE.UTF-8";
 		extraLocaleSettings =
 		{
 			LC_COLLATE = "sv_SE.UTF-8";
@@ -154,6 +154,7 @@
 			flatpak
 			openssl
 			pcmanfm
+			parallel
 			pinentry-qt
 			pulsemixer
 			unzip
@@ -199,14 +200,6 @@
 		resolved =
 		{
 			enable = true;
-		};
-		udev =
-		{
-			packages = with pkgs; 
-			[
-				platformio-core.udev
-				openocd
-			];
 		};
 		xserver =
 		{
